@@ -21,7 +21,7 @@ type ApodItem = {
   copyright?: string;
 };
 
-const API_KEY = "BdY29fR1DkQHxQeeDSlQu5hFJjiBl47wnaLeL7pJ";
+const API_KEY = process.env.EXPO_PUBLIC_NASA_API_KEY;
 
 export default function SearchScreen() {
   const [fromDate, setFromDate] = useState("2026-03-20");

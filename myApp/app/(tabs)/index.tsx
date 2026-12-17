@@ -19,7 +19,7 @@ type ApodItem = {
   copyright?: string;
 };
 
-const API_KEY = "BdY29fR1DkQHxQeeDSlQu5hFJjiBl47wnaLeL7pJ";
+const API_KEY = process.env.EXPO_PUBLIC_NASA_API_KEY;
 const MIN_YEAR = 1996;
 
 function pad(num: number) {
